@@ -36,33 +36,39 @@ O projeto está organizado em camadas para separar as responsabilidades:
 ## Estrutura de pastas
 
 ```text
-src/
-└── main/
-    └── java/
-        └── br/com/agendamento/
-            ├── config/
-            ├── dao/
-            ├── model/
-            ├── service/
-            └── Main.java
+
 ```
+SistemaAgendamento/
+├── database/
+│   └── schema.sql
+├── src/
+│   └── main/
+│       └── java/
+│           └── br/com/agendamento/
+│               ├── config/
+│               ├── dao/
+│               ├── model/
+│               ├── service/
+│               └── Main.java
+├── pom.xml
+└── README.md
 
 ## Banco de dados
 
-O sistema utiliza MySQL, com um banco de dados chamado `sistema_agendamento`.
+O sistema utiliza MySQL, com um banco de dados chamado sistema_agendamento.
 
-As tabelas foram criadas manualmente utilizando o MySQL Workbench.
+A estrutura do banco está disponível no arquivo database/schema.sql, que contém os comandos SQL para criação das tabelas e seus relacionamentos.
 
-A conexão é realizada por JDBC, com a senha armazenada na variável de ambiente `DB_PASSWORD`.
+A conexão com o banco é realizada por JDBC, utilizando a variável de ambiente DB_PASSWORD para armazenar a senha de acesso.
 
 ## Como executar o projeto
 
 1. Instale o JDK 21.
 2. Instale e inicie o MySQL.
-3. Crie o banco de dados `sistema_agendamento`.
-4. Crie as tabelas necessárias conforme a estrutura utilizada pelo projeto.
-5. Configure a variável de ambiente `DB_PASSWORD` com a senha do MySQL.
-6. Importe o projeto como um projeto Maven na IDE.
+3. Abra o MySQL Workbench e execute o script `database/schema.sql` para criar o banco e suas tabelas.
+4. Configure a variável de ambiente `DB_PASSWORD` com a senha do usuário MySQL configurado no projeto.
+5. Importe o projeto como um projeto Maven na IDE.
+6. Aguarde a resolução das dependências do Maven.
 7. Execute a classe `Main.java`.
 
 ## Autora
