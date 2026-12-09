@@ -1,10 +1,10 @@
-# Sistema de Agendamento
+<h2 > 🕸 Sistema agendamento </h2>
 
 Aplicação desenvolvida em Java para gerenciamento de agendamentos, pacientes, profissionais e especialidades médicas.
 
 O projeto foi desenvolvido com foco na prática de Programação Orientada a Objetos, acesso a banco de dados com JDBC e organização em camadas.
 
-## Tecnologias utilizadas
+## 🐝 Tecnologias utilizadas
 
 - Java 21
 - MySQL
@@ -12,7 +12,7 @@ O projeto foi desenvolvido com foco na prática de Programação Orientada a Obj
 - Maven
 - Git e GitHub
 
-## Funcionalidades
+## 🐝 Funcionalidades
 
 - Cadastro, listagem, busca, atualização e exclusão de pacientes.
 - Busca e atualização de profissionais.
@@ -23,7 +23,7 @@ O projeto foi desenvolvido com foco na prática de Programação Orientada a Obj
 - Validação de dados.
 - Verificação de conflitos de horários.
 
-## Arquitetura do projeto
+## 🐝 Arquitetura do projeto
 
 O projeto está organizado em camadas para separar as responsabilidades:
 
@@ -33,11 +33,9 @@ O projeto está organizado em camadas para separar as responsabilidades:
 - **Config:** configura a conexão com o banco de dados.
 - **Main:** disponibiliza a interface de interação pelo terminal.
 
-## Estrutura de pastas
+## 🐝 Estrutura de pastas
 
 ```text
-
-```
 SistemaAgendamento/
 ├── database/
 │   └── schema.sql
@@ -52,8 +50,9 @@ SistemaAgendamento/
 │               └── Main.java
 ├── pom.xml
 └── README.md
+```
 
-## Banco de dados
+## 🐝 Banco de dados
 
 O sistema utiliza MySQL, com um banco de dados chamado sistema_agendamento.
 
@@ -61,7 +60,7 @@ A estrutura do banco está disponível no arquivo database/schema.sql, que cont�
 
 A conexão com o banco é realizada por JDBC, utilizando a variável de ambiente DB_PASSWORD para armazenar a senha de acesso.
 
-## Como executar o projeto
+## 🐝 Como executar o projeto
 
 1. Instale o JDK 21.
 2. Instale e inicie o MySQL.
@@ -71,6 +70,6 @@ A conexão com o banco é realizada por JDBC, utilizando a variável de ambiente
 6. Aguarde a resolução das dependências do Maven.
 7. Execute a classe `Main.java`.
 
-## Autora
+## ⋆🐝 Autora
 
 Desenvolvido como projeto de estudo e portfólio, com o objetivo de aplicar conhecimentos em Java, JDBC, MySQL, Maven e desenvolvimento orientado a objetos.
